@@ -1,21 +1,194 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yarlon Paulino | Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <table border="2">
-        <tr>
-            <th>NOME</th>
-            <th>Idade</th>
-            <th>Altura</th>
-        </tr>
-            <td>João</td>
-            <td>32 anos</td>
-            <td>1,90cm</td>
-    </table>
-    
+
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="#sobre" class="logo">Yarlon Paulino</a>
+      <nav class="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos" class="so-desktop">Projetos</a>
+        <a href="#contato" class="menu-contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SOBRE -->
+    <section id="sobre" class="container hero">
+      <img src="img/foto.jpg" alt="Foto de perfil" class="foto">
+
+      <div class="hero-texto so-desktop">
+        <p class="sobretitulo">Estudante de Sistemas de Informação</p>
+        <h1>Criando interfaces simples,<br>funcionais e acessíveis.</h1>
+        <p class="descricao">Olá, mim chamo Yarlon Paulino sou estudante de sistemas de Informação, pretendo mim especializar na área de cibersegurança, mas especificamente na área de pentester read time, estou em busca de constate evoluçãoe disposto a conhecer novas áreas.</p>
+        <div class="botoes">
+          <a href="#projetos" class="botao botao-primario">Ver projetos</a>
+          <a href="#contato" class="botao botao-secundario">Entrar em contato</a>
+        </div>
+      </div>
+
+      <div class="hero-texto so-mobile">
+        <h1>Olá, sou Yarlon Paulino</h1>
+        <p class="cargo">Estudante de Sistemas de informação Iniciante</p>
+        <p class="descricao">Tenho 20 anos estou no primeiro semestre da faculdade, ainda estou no processo de adiquirir conhecimento, mas espero que logo logo esteja fazendo pojetos importantes, sei usar HTML e CSS, ambos intermediário e estou evoluído mais a cada dia.</p>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="container habilidades">
+      <h2><span class="so-desktop">Tecnologias &amp; Conhecimentos</span><span class="so-mobile">Habilidades &amp; Ferramentas</span></h2>
+      <ul class="so-desktop lista-habilidades">
+        <li>HTML5 Semântico</li>
+        <li>CSS3 &amp; Responsividade</li>
+        <li>Flexbox &amp; Grid</li>
+        <li>Git &amp; GitHub</li>
+      </ul>
+      <ul class="so-mobile lista-habilidades">
+        <li>HTML5 Semântico</li>
+        <li>CSS3 &amp; Flexbox</li>
+        <li>Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="container projetos">
+      <p class="rotulo">Portfólio</p>
+      <div class="titulo-linha">
+        <h2 class="titulo">Projetos de Prática</h2>
+        <span class="contador so-mobile">projetos</span>
+      </div>
+      <p class="subtitulo so-desktop">Páginas e exercícios desenvolvidos com atenção à semântica, organização de estilos e clareza visual.</p>
+
+      <div class="grade so-desktop">
+        <article class="card">
+          <h3>Galeria de imagens</h3>
+          <p>Página em formato de galeria de fotos, onde se podia guardar suas foto de forma simples e bonita.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS grid e display</li></ul>
+          <ul class="link-codigo"><li><a href="#">Código</a></li></ul>
+        </article>
+        <article class="card">
+          <h3>Boletim escola</h3>
+          <p>Boletim escolar onde se armazenava as notas que cada aluno tirava em cada matéria.</p>
+          <ul class="tags"><li>CSS Flexbox</li><li>HTML tabelas</li></ul>
+          <ul class="link-codigo"><li><a href="#">Código</a></li></ul>
+        </article>
+        <article class="card">
+          <h3>Controle de estoque</h3>
+          <p>Sistema criado para vlidar, guardar e manter sobre ordem um estoque.</p>
+          <ul class="tags"><li>javascript</li><li>Auilio de IA</li></ul>
+          <ul class="link-codigo"><li><a href="#">Código</a></li></ul>
+        </article>
+      </div>
+
+      <div class="grade so-mobile">
+        <article class="card">
+          <span class="categoria">Estrutura &amp; Semântica</span>
+          <h3>Página de Receitas</h3>
+          <p>Página web responsiva com foco em hierarquia semântica, listas organizadas, tipografia limpa e imagens fluidas.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS Básico</li><li>Mobile-first</li></ul>
+          <a href="#" class="github">Código GitHub <span>‹ ›</span></a>
+        </article>
+        <article class="card">
+          <span class="categoria">Design &amp; Tipografia</span>
+          <h3>Tributo a Alan Turing</h3>
+          <p>Página biográfica com linha do tempo responsiva, citações estilizadas e alinhamentos refinados com Flexbox.</p>
+          <ul class="tags"><li>CSS Flexbox</li><li>Acessibilidade</li><li>Git</li></ul>
+          <a href="#" class="github">Código GitHub <span>‹ ›</span></a>
+        </article>
+        <article class="card">
+          <span class="categoria">Layout &amp; Interatividade</span>
+          <h3>Clone de Landing Page</h3>
+          <p>Recriação mobile-first de landing page com navegação adaptável, cards de serviços e microinterações de hover.</p>
+          <ul class="tags"><li>Tailwind CSS</li><li>Responsivo</li><li>GitHub Pages</li></ul>
+          <a href="#" class="github">Código GitHub <span>‹ ›</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="container contato">
+      <div class="contato-info">
+        <p class="rotulo"><span class="so-desktop">Contato</span><span class="so-mobile">Conexão</span></p>
+        <h2 class="titulo">Vamos conversar?</h2>
+        <p class="subtitulo so-desktop">Seja para tirar dúvidas de código, oportunidades de estágio júnior ou bater um papo sobre tecnologia, mande uma mensagem.</p>
+        <p class="subtitulo so-mobile">Estou disponível para vagas de estágio e projetos júnior. Fique à vontade para me chamar diretamente:</p>
+
+        <div class="so-desktop">
+          <dl class="dados">
+            <div><dt>E-mail:</dt><dd><a href="mailto:yarlonpaulino37@gmail.com">yarlonpaulino37@gmail.com</a></dd></div>
+            <div><dt>WhatsApp:</dt><dd><a href="https://wa.me/5585998217719">+55 85 998217719</a></dd></div>
+            <div><dt>Localização:</dt><dd class="leve">Fortaleza, CE</dd></div>
+          </dl>
+          <p class="redes-texto"><a href="#">GitHub</a><span>•</span><a href="#">LinkedIn</a><span>•</span><a href="#">Instagram</a></p>
+        </div>
+
+        <div class="so-mobile">
+          <div class="atalhos">
+            <a href="https://wa.me/558598217719">
+              <svg viewBox="0 0 24 24" class="verde"><path d="M3 3h18v14H7l-4 4zM7 7h10M7 10h10M7 13h7"/></svg>WhatsApp
+            </a>
+            <a href="mailto:yarlonpaulino37@gmail.com">
+              <svg viewBox="0 0 24 24" class="azul"><path d="M3 5h18v14H3zM3 7l9 6 9-6"/></svg>E-mail
+            </a>
+          </div>
+          <div class="redes-caixa">
+            <span>Redes Sociais:</span>
+            <a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">Instagram</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="formulario" action="#" method="post">
+        <label for="nome"><span class="so-desktop">Nome</span><span class="so-mobile">Seu Nome</span></label>
+        <input type="text" id="nome" name="nome" required>
+        <label for="email" class="so-desktop">E-mail</label>
+        <input type="email" id="email" name="email" class="so-desktop" placeholder="seu@email.com">
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" required></textarea>
+        <button type="submit" class="botao botao-primario">
+          <svg viewBox="0 0 24 24" class="so-mobile"><path d="M3 4l18 8-18 8 2-8zM5 12h8"/></svg>
+          <span>Enviar <span class="maiuscula">mensagem</span></span>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo so-desktop">
+      <p>© 2024 Lucas Mendes. Todos os direitos reservados.</p>
+      <small>Feito com HTML5 &amp; CSS3</small>
+    </div>
+    <div class="container rodape-mobile so-mobile">
+      <p class="mono">yarlonpaulino37@gmail.com</p>
+      <p>© 2026 Yarlon Paulino, Estudante de Sistema de Informação</p>
+    </div>
+  </footer>
+
+  <nav class="barra-inferior so-mobile">
+    <a href="#sobre"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2c0-6 16-6 16 0v2z"/></svg>Sobre</a>
+    <a href="#projetos"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM10 9l-3 3 3 3M14 9l3 3-3 3"/></svg>Projetos</a>
+    <a href="#contato"><svg viewBox="0 0 24 24"><path d="M3 3h18v14H7l-4 4z"/></svg>Contato</a>
+  </nav>
+
+  <!-- Placeholders diferentes entre celular e desktop (HTML não permite trocar via CSS) -->
+  <script>
+    const tela = window.matchMedia('(min-width: 800px)');
+    function ajustarTextos() {
+      document.getElementById('nome').placeholder = tela.matches ? 'Seu nome' : 'Ex: Ana Silva (Recrutadora)';
+      document.getElementById('mensagem').placeholder = tela.matches ? 'Como posso ajudar?' : 'Olá Lucas! Gostaria de conversar sobre uma vaga...';
+    }
+    tela.addEventListener('change', ajustarTextos);
+    ajustarTextos();
+  </script>
 </body>
 </html>
